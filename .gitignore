@@ -1,0 +1,9 @@
+# Dependências
+node_modules/
+
+# Todos os arquivos .txt
+*.txt
+
+anotherFile.js
+app-async.js
+appBackup.js
